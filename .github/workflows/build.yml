@@ -1,0 +1,40 @@
+name: Nightly all-time wins
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "35 9 * * *"   # backup only; the main trigger is an outside call at 4:00 AM Eastern
+permissions:
+  contents: write
+concurrency:
+  group: all-time-wins
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Build the feed
+        working-directory: model
+        run: |
+          set -o pipefail
+          mkdir -p ../feed
+          python build.py
+      - name: Publish the feed (feed branch, latest only)
+        run: |
+          mkdir -p /tmp/feed && cp feed/*.json /tmp/feed/
+          cd /tmp/feed
+          git init -q -b feed
+          git config user.name "ncaa-all-time-wins-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Feed $(date -u '+%Y-%m-%d %H:%MZ')"
+          for i in 1 2 3; do git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed && exit 0; sleep 10; done
+          exit 1
+      - name: Save ranks for tomorrow's markers
+        run: bash .github/save_state.sh "Ranks $(date -u '+%Y-%m-%d')"

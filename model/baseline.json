@@ -1,0 +1,908 @@
+{
+ "through": 2026,
+ "source": "NCAA Division I Basketball Records books (2026 editions), All-Time Winningest by victories",
+ "men": [
+  {
+   "id": 96,
+   "name": "KENTUCKY",
+   "abbr": "UK",
+   "w": 2444,
+   "l": 784,
+   "bg": "#0033A0",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2305,
+   "name": "KANSAS",
+   "abbr": "KU",
+   "w": 2438,
+   "l": 920,
+   "bg": "#0051BA",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 153,
+   "name": "NORTH CAROLINA",
+   "abbr": "UNC",
+   "w": 2419,
+   "l": 883,
+   "bg": "#13294B",
+   "fg": "#7BAFD4"
+  },
+  {
+   "id": 150,
+   "name": "DUKE",
+   "abbr": "DUKE",
+   "w": 2370,
+   "l": 936,
+   "bg": "#00539B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 26,
+   "name": "UCLA",
+   "abbr": "UCLA",
+   "w": 2049,
+   "l": 928,
+   "bg": "#2774AE",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 218,
+   "name": "TEMPLE",
+   "abbr": "TEM",
+   "w": 2026,
+   "l": 1188,
+   "bg": "#A41E35",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 183,
+   "name": "SYRACUSE",
+   "abbr": "SYR",
+   "w": 2022,
+   "l": 1012,
+   "bg": "#4C1608",
+   "fg": "#FF6A3A"
+  },
+  {
+   "id": 2599,
+   "name": "ST. JOHN'S",
+   "abbr": "SJU",
+   "w": 2003,
+   "l": 1110,
+   "bg": "#D10000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 87,
+   "name": "NOTRE DAME",
+   "abbr": "ND",
+   "w": 1991,
+   "l": 1145,
+   "bg": "#3D2E00",
+   "fg": "#E0B000"
+  },
+  {
+   "id": 2509,
+   "name": "PURDUE",
+   "abbr": "PUR",
+   "w": 1983,
+   "l": 1101,
+   "bg": "#3D3424",
+   "fg": "#CEB888"
+  },
+  {
+   "id": 84,
+   "name": "INDIANA",
+   "abbr": "IU",
+   "w": 1968,
+   "l": 1144,
+   "bg": "#970310",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 356,
+   "name": "ILLINOIS",
+   "abbr": "ILL",
+   "w": 1957,
+   "l": 1083,
+   "bg": "#13294B",
+   "fg": "#FF5F05"
+  },
+  {
+   "id": 12,
+   "name": "ARIZONA",
+   "abbr": "ARIZ",
+   "w": 1949,
+   "l": 1002,
+   "bg": "#CC0033",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2132,
+   "name": "CINCINNATI",
+   "abbr": "CIN",
+   "w": 1948,
+   "l": 1110,
+   "bg": "#E00122",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 252,
+   "name": "BYU",
+   "abbr": "BYU",
+   "w": 1941,
+   "l": 1167,
+   "bg": "#0047BA",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 251,
+   "name": "TEXAS",
+   "abbr": "TEX",
+   "w": 1940,
+   "l": 1170,
+   "bg": "#341B10",
+   "fg": "#AF5C37"
+  },
+  {
+   "id": 98,
+   "name": "WESTERN KENTUCKY",
+   "abbr": "WKU",
+   "w": 1929,
+   "l": 1014,
+   "bg": "#E13A3E",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 222,
+   "name": "VILLANOVA",
+   "abbr": "VILL",
+   "w": 1927,
+   "l": 1013,
+   "bg": "#00205B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 254,
+   "name": "UTAH",
+   "abbr": "UTAH",
+   "w": 1924,
+   "l": 1123,
+   "bg": "#BE0000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 277,
+   "name": "WEST VIRGINIA",
+   "abbr": "WVU",
+   "w": 1895,
+   "l": 1202,
+   "bg": "#002855",
+   "fg": "#EAAA00"
+  },
+  {
+   "id": 41,
+   "name": "UCONN",
+   "abbr": "CONN",
+   "w": 1895,
+   "l": 1032,
+   "bg": "#0C2340",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 264,
+   "name": "WASHINGTON",
+   "abbr": "WASH",
+   "w": 1891,
+   "l": 1303,
+   "bg": "#33006F",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 127,
+   "name": "MICHIGAN STATE",
+   "abbr": "MSU",
+   "w": 1888,
+   "l": 1171,
+   "bg": "#173F35",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2250,
+   "name": "GONZAGA",
+   "abbr": "GONZ",
+   "w": 1873,
+   "l": 1132,
+   "bg": "#041E42",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 219,
+   "name": "PENN",
+   "abbr": "PENN",
+   "w": 1872,
+   "l": 1201,
+   "bg": "#082A74",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 163,
+   "name": "PRINCETON",
+   "abbr": "PRIN",
+   "w": 1859,
+   "l": 1155,
+   "bg": "#4C2A08",
+   "fg": "#FF8F00"
+  },
+  {
+   "id": 8,
+   "name": "ARKANSAS",
+   "abbr": "ARK",
+   "w": 1849,
+   "l": 1037,
+   "bg": "#A32136",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 152,
+   "name": "NC STATE",
+   "abbr": "NCSU",
+   "w": 1848,
+   "l": 1169,
+   "bg": "#CC0000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 204,
+   "name": "OREGON STATE",
+   "abbr": "ORST",
+   "w": 1847,
+   "l": 1473,
+   "bg": "#4C1F00",
+   "fg": "#DC4405"
+  },
+  {
+   "id": 333,
+   "name": "ALABAMA",
+   "abbr": "ALA",
+   "w": 1845,
+   "l": 1118,
+   "bg": "#9E1B32",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 97,
+   "name": "LOUISVILLE",
+   "abbr": "LOU",
+   "w": 1835,
+   "l": 1030,
+   "bg": "#C9001F",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 194,
+   "name": "OHIO STATE",
+   "abbr": "OSU",
+   "w": 1828,
+   "l": 1176,
+   "bg": "#BA0C2F",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2633,
+   "name": "TENNESSEE",
+   "abbr": "TENN",
+   "w": 1827,
+   "l": 1123,
+   "bg": "#B35A00",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 71,
+   "name": "BRADLEY",
+   "abbr": "BRAD",
+   "w": 1818,
+   "l": 1287,
+   "bg": "#B70002",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 201,
+   "name": "OKLAHOMA",
+   "abbr": "OU",
+   "w": 1817,
+   "l": 1179,
+   "bg": "#990000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2483,
+   "name": "OREGON",
+   "abbr": "ORE",
+   "w": 1816,
+   "l": 1448,
+   "bg": "#002C16",
+   "fg": "#00934B"
+  },
+  {
+   "id": 2168,
+   "name": "DAYTON",
+   "abbr": "DAY",
+   "w": 1807,
+   "l": 1184,
+   "bg": "#004B8D",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2294,
+   "name": "IOWA",
+   "abbr": "IOWA",
+   "w": 1799,
+   "l": 1246,
+   "bg": "#231F20",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 258,
+   "name": "VIRGINIA",
+   "abbr": "UVA",
+   "w": 1787,
+   "l": 1238,
+   "bg": "#232D4B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 197,
+   "name": "OKLAHOMA STATE",
+   "abbr": "OKST",
+   "w": 1785,
+   "l": 1282,
+   "bg": "#4C2200",
+   "fg": "#FF7300"
+  },
+  {
+   "id": 2623,
+   "name": "MISSOURI STATE",
+   "abbr": "MOST",
+   "w": 1785,
+   "l": 1098,
+   "bg": "#5E0009",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 269,
+   "name": "MARQUETTE",
+   "abbr": "MARQ",
+   "w": 1775,
+   "l": 1093,
+   "bg": "#003366",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2006,
+   "name": "AKRON",
+   "abbr": "AKR",
+   "w": 1774,
+   "l": 1092,
+   "bg": "#041E42",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 93,
+   "name": "MURRAY STATE",
+   "abbr": "MUR",
+   "w": 1772,
+   "l": 984,
+   "bg": "#002148",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 328,
+   "name": "UTAH STATE",
+   "abbr": "USU",
+   "w": 1769,
+   "l": 1171,
+   "bg": "#0F2439",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2306,
+   "name": "KANSAS STATE",
+   "abbr": "KSU",
+   "w": 1768,
+   "l": 1275,
+   "bg": "#330A57",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 46,
+   "name": "GEORGETOWN",
+   "abbr": "GTWN",
+   "w": 1756,
+   "l": 1190,
+   "bg": "#110E42",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 275,
+   "name": "WISCONSIN",
+   "abbr": "WIS",
+   "w": 1756,
+   "l": 1310,
+   "bg": "#A00000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 156,
+   "name": "CREIGHTON",
+   "abbr": "CREI",
+   "w": 1751,
+   "l": 1128,
+   "bg": "#005CA9",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2603,
+   "name": "SAINT JOSEPH'S",
+   "abbr": "JOES",
+   "w": 1750,
+   "l": 1243,
+   "bg": "#9E1B32",
+   "fg": "#FFFFFF"
+  }
+ ],
+ "women": [
+  {
+   "id": 2633,
+   "name": "TENNESSEE",
+   "abbr": "TENN",
+   "w": 1511,
+   "l": 411,
+   "bg": "#B35A00",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 41,
+   "name": "UCONN",
+   "abbr": "CONN",
+   "w": 1379,
+   "l": 328,
+   "bg": "#0C2340",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 251,
+   "name": "TEXAS",
+   "abbr": "TEX",
+   "w": 1286,
+   "l": 449,
+   "bg": "#341B10",
+   "fg": "#AF5C37"
+  },
+  {
+   "id": 256,
+   "name": "JAMES MADISON",
+   "abbr": "JMU",
+   "w": 1281,
+   "l": 613,
+   "bg": "#450084",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 24,
+   "name": "STANFORD",
+   "abbr": "STAN",
+   "w": 1277,
+   "l": 387,
+   "bg": "#8C1515",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2617,
+   "name": "STEPHEN F AUSTIN",
+   "abbr": "SFA",
+   "w": 1258,
+   "l": 506,
+   "bg": "#393996",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2348,
+   "name": "LOUISIANA TECH",
+   "abbr": "LT",
+   "w": 1251,
+   "l": 429,
+   "bg": "#003087",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 295,
+   "name": "OLD DOMINION",
+   "abbr": "ODU",
+   "w": 1201,
+   "l": 532,
+   "bg": "#003768",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2571,
+   "name": "SOUTH DAKOTA ST",
+   "abbr": "SDST",
+   "w": 1181,
+   "l": 470,
+   "bg": "#0033A0",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 120,
+   "name": "MARYLAND",
+   "abbr": "MD",
+   "w": 1174,
+   "l": 481,
+   "bg": "#CE1126",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2739,
+   "name": "GREEN BAY",
+   "abbr": "GB",
+   "w": 1167,
+   "l": 406,
+   "bg": "#006633",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 87,
+   "name": "NOTRE DAME",
+   "abbr": "ND",
+   "w": 1154,
+   "l": 400,
+   "bg": "#3D2E00",
+   "fg": "#E0B000"
+  },
+  {
+   "id": 194,
+   "name": "OHIO STATE",
+   "abbr": "OSU",
+   "w": 1154,
+   "l": 502,
+   "bg": "#BA0C2F",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 239,
+   "name": "BAYLOR",
+   "abbr": "BAY",
+   "w": 1153,
+   "l": 547,
+   "bg": "#154734",
+   "fg": "#FFB81C"
+  },
+  {
+   "id": 2057,
+   "name": "BELMONT",
+   "abbr": "BEL",
+   "w": 1129,
+   "l": 588,
+   "bg": "#182142",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 153,
+   "name": "NORTH CAROLINA",
+   "abbr": "UNC",
+   "w": 1122,
+   "l": 527,
+   "bg": "#13294B",
+   "fg": "#7BAFD4"
+  },
+  {
+   "id": 98,
+   "name": "WESTERN KENTUCKY",
+   "abbr": "WKU",
+   "w": 1116,
+   "l": 588,
+   "bg": "#E13A3E",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 61,
+   "name": "GEORGIA",
+   "abbr": "UGA",
+   "w": 1108,
+   "l": 518,
+   "bg": "#BA0C2F",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 99,
+   "name": "LSU",
+   "abbr": "LSU",
+   "w": 1102,
+   "l": 513,
+   "bg": "#461D76",
+   "fg": "#FDD023"
+  },
+  {
+   "id": 152,
+   "name": "NC STATE",
+   "abbr": "NCSU",
+   "w": 1098,
+   "l": 515,
+   "bg": "#CC0000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2579,
+   "name": "SOUTH CAROLINA",
+   "abbr": "SC",
+   "w": 1091,
+   "l": 543,
+   "bg": "#73000A",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2306,
+   "name": "KANSAS STATE",
+   "abbr": "KSU",
+   "w": 1090,
+   "l": 690,
+   "bg": "#330A57",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2635,
+   "name": "TENNESSEE TECH",
+   "abbr": "TNTC",
+   "w": 1073,
+   "l": 635,
+   "bg": "#5A4099",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2393,
+   "name": "MIDDLE TENNESSEE",
+   "abbr": "MTSU",
+   "w": 1071,
+   "l": 480,
+   "bg": "#036EB7",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 150,
+   "name": "DUKE",
+   "abbr": "DUKE",
+   "w": 1064,
+   "l": 472,
+   "bg": "#00539B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 97,
+   "name": "LOUISVILLE",
+   "abbr": "LOU",
+   "w": 1062,
+   "l": 545,
+   "bg": "#C9001F",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 254,
+   "name": "UTAH",
+   "abbr": "UTAH",
+   "w": 1049,
+   "l": 522,
+   "bg": "#BE0000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2623,
+   "name": "MISSOURI STATE",
+   "abbr": "MOST",
+   "w": 1042,
+   "l": 661,
+   "bg": "#5E0009",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 149,
+   "name": "MONTANA",
+   "abbr": "MONT",
+   "w": 1040,
+   "l": 491,
+   "bg": "#751D4A",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 299,
+   "name": "LONG BEACH STATE",
+   "abbr": "LBSU",
+   "w": 1037,
+   "l": 679,
+   "bg": "#484848",
+   "fg": "#F1F2F3"
+  },
+  {
+   "id": 164,
+   "name": "RUTGERS",
+   "abbr": "RUTG",
+   "w": 1034,
+   "l": 559,
+   "bg": "#CE0E2D",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 213,
+   "name": "PENN STATE",
+   "abbr": "PSU",
+   "w": 1032,
+   "l": 605,
+   "bg": "#061440",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2641,
+   "name": "TEXAS TECH",
+   "abbr": "TTU",
+   "w": 1028,
+   "l": 609,
+   "bg": "#DA291C",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2,
+   "name": "AUBURN",
+   "abbr": "AUB",
+   "w": 1022,
+   "l": 596,
+   "bg": "#002B5C",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 284,
+   "name": "STONEHILL",
+   "abbr": "STO",
+   "w": 1020,
+   "l": 474,
+   "bg": "#3A3A3A",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2294,
+   "name": "IOWA",
+   "abbr": "IOWA",
+   "w": 1019,
+   "l": 555,
+   "bg": "#231F20",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 258,
+   "name": "VIRGINIA",
+   "abbr": "UVA",
+   "w": 1015,
+   "l": 576,
+   "bg": "#232D4B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 26,
+   "name": "UCLA",
+   "abbr": "UCLA",
+   "w": 1015,
+   "l": 570,
+   "bg": "#2774AE",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 94,
+   "name": "NORTHERN KY",
+   "abbr": "NKU",
+   "w": 1012,
+   "l": 526,
+   "bg": "#4C3C0D",
+   "fg": "#FFC82E"
+  },
+  {
+   "id": 2181,
+   "name": "DRAKE",
+   "abbr": "DRKE",
+   "w": 1008,
+   "l": 578,
+   "bg": "#005596",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2449,
+   "name": "NORTH DAKOTA ST",
+   "abbr": "NDSU",
+   "w": 996,
+   "l": 617,
+   "bg": "#01402A",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 155,
+   "name": "NORTH DAKOTA",
+   "abbr": "UND",
+   "w": 996,
+   "l": 540,
+   "bg": "#003020",
+   "fg": "#00A26B"
+  },
+  {
+   "id": 236,
+   "name": "CHATTANOOGA",
+   "abbr": "UTC",
+   "w": 987,
+   "l": 565,
+   "bg": "#00386B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2110,
+   "name": "CENTRAL ARKANSAS",
+   "abbr": "CARK",
+   "w": 980,
+   "l": 566,
+   "bg": "#323233",
+   "fg": "#A7A9AC"
+  },
+  {
+   "id": 2603,
+   "name": "SAINT JOSEPH'S",
+   "abbr": "JOES",
+   "w": 974,
+   "l": 568,
+   "bg": "#9E1B32",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 145,
+   "name": "OLE MISS",
+   "abbr": "MISS",
+   "w": 972,
+   "l": 634,
+   "bg": "#13294B",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 201,
+   "name": "OKLAHOMA",
+   "abbr": "OU",
+   "w": 964,
+   "l": 630,
+   "bg": "#990000",
+   "fg": "#FFFFFF"
+  },
+  {
+   "id": 2509,
+   "name": "PURDUE",
+   "abbr": "PUR",
+   "w": 961,
+   "l": 592,
+   "bg": "#3D3424",
+   "fg": "#CEB888"
+  },
+  {
+   "id": 238,
+   "name": "VANDERBILT",
+   "abbr": "VAN",
+   "w": 959,
+   "l": 560,
+   "bg": "#3A3A3A",
+   "fg": "#CFAE70"
+  },
+  {
+   "id": 127,
+   "name": "MICHIGAN STATE",
+   "abbr": "MSU",
+   "w": 957,
+   "l": 607,
+   "bg": "#173F35",
+   "fg": "#FFFFFF"
+  }
+ ]
+}
